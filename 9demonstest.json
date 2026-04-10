@@ -1,0 +1,112 @@
+{
+  "demons": [
+    {
+      "id": "prokrastination",
+      "name": "Demon der Prokrastination",
+      "short": "Prokrastination",
+      "questions": [
+        "Ich schiebe eine klare, wichtige Aufgabe vor mir her, obwohl ich genau weiß, was zu tun wäre.",
+        "Ich verliere mich in Planung/Recherche, weil der nächste konkrete Schritt sich „zu final“ anfühlt.",
+        "Ich baue mir Bedingungen („erst wenn X, dann…“), bevor ich überhaupt anfange.",
+        "Ich halte mir Optionen offen, statt mich festzulegen – und dadurch passiert am Ende weniger.",
+        "Kurz bevor ich handeln müsste, finde ich Gründe, warum es noch nicht der richtige Zeitpunkt ist."
+      ]
+    },
+    {
+      "id": "perfektion",
+      "name": "Demon der Perfektion",
+      "short": "Perfektion",
+      "questions": [
+        "Ich überarbeite Dinge zu lange, weil sie sich noch nicht „sicher genug“ anfühlen.",
+        "Ich liefere lieber später ab, wenn es dafür „rund“ ist – statt früher mit Feedback vom Markt.",
+        "Ich suche nach dem idealen Setup/Tool/Framework, bevor ich etwas rausgebe.",
+        "Wenn etwas nicht richtig gut werden kann, mache ich es lieber gar nicht.",
+        "Ich vergleiche mich stark mit anderen und fühle mich dadurch schnell „nicht gut genug“ für den nächsten Schritt."
+      ]
+    },
+    {
+      "id": "bequemlichkeit",
+      "name": "Demon der Bequemlichkeit",
+      "short": "Bequemlichkeit",
+      "questions": [
+        "Wenn etwas stabil läuft, verliere ich den Drang, mutige nächste Schritte zu gehen.",
+        "Ich entscheide mich oft für den bequemen Weg, obwohl ich weiß, dass er mich kleiner hält.",
+        "Ich halte lieber den Status quo, statt eine Veränderung zu riskieren, die kurzfristig unbequem wäre.",
+        "Ich schiebe Themen weg, die Wachstum bringen würden, weil sie Reibung erzeugen (z.B. Struktur, Personal, klare Standards).",
+        "Ich beruhige mich mit „läuft doch“, obwohl ich innerlich weiß, dass ich unter Potenzial spiele."
+      ]
+    },
+    {
+      "id": "verzettelung",
+      "name": "Demon der Verzettelung",
+      "short": "Verzettelung",
+      "questions": [
+        "Wenn eine Aufgabe Spannung auslöst, mache ich stattdessen kleinere Dinge, die sich produktiv anfühlen.",
+        "Ich öffne viele Tabs/Notizen/Tools, ohne dass daraus echte Entscheidungen oder Output entstehen.",
+        "Ich wechsle häufig zwischen Aufgaben, statt eine Kernaufgabe sauber zu Ende zu bringen.",
+        "Ich checke zwischendurch Dinge (Mails, Chats, Social, News), obwohl es für den Moment unnötig ist.",
+        "Am Ende des Tages war ich beschäftigt – aber der eine wichtigste Punkt ist liegen geblieben."
+      ]
+    },
+    {
+      "id": "getriebenheit",
+      "name": "Demon der Getriebenheit",
+      "short": "Getriebenheit",
+      "questions": [
+        "Selbst wenn ich objektiv viel erreicht habe, fühlt es sich selten nach „genug“ an.",
+        "Ich kann schwer abschalten, weil ich das Gefühl habe, sonst verliere ich Vorsprung oder Kontrolle über den Erfolg.",
+        "Erholung fühlt sich für mich schnell wie Zeitverschwendung oder Risiko an.",
+        "Ich erzeuge Druck durch meine eigenen Standards, auch wenn niemand von außen ihn macht.",
+        "Ich bin innerlich oft angespannt, selbst wenn gerade kein akuter Brand im Business ist."
+      ]
+    },
+    {
+      "id": "kontrolle",
+      "name": "Demon der Kontrolle",
+      "short": "Kontrolle",
+      "questions": [
+        "Ich delegiere Aufgaben, aber die wichtigsten Entscheidungen bleiben am Ende trotzdem bei mir.",
+        "Ich mische mich ein, weil ich glaube, sonst wird es nicht richtig gemacht oder es geht schief.",
+        "Ich merke, dass mein Team bei mir Rückversicherung sucht, statt selbst zu entscheiden.",
+        "Wenn ich nicht erreichbar bin, habe ich im Hintergrund das Gefühl, dass etwas entgleitet.",
+        "Ich könnte nicht 14 Tage weg sein, ohne regelmäßig zu prüfen oder einzugreifen."
+      ]
+    },
+    {
+      "id": "ego",
+      "name": "Demon des Egos",
+      "short": "Ego",
+      "questions": [
+        "Ich denke bei Entscheidungen auch daran, wie es nach außen wirkt.",
+        "Ich tue mich schwer damit, Anfänger zu sein oder etwas „unfertig“ zu zeigen.",
+        "Feedback triggert bei mir schnell Rechtfertigung (erst erklären, warum ich’s so gemacht habe).",
+        "Ich habe manchmal den Impuls, Basics zu überspringen, weil sie sich „zu klein“ anfühlen.",
+        "Ein Teil von mir will lieber souverän wirken als wirklich sauber lernen."
+      ]
+    },
+    {
+      "id": "ablehnung",
+      "name": "Demon der Ablehnung",
+      "short": "Ablehnung",
+      "questions": [
+        "Ich vermeide klare Ansagen, weil ich keine Spannung oder Enttäuschung auslösen will.",
+        "Ich frage zu selten nach (Sales, Kunden, Team), weil ein Nein oder Konflikt sich unangenehm anfühlt.",
+        "Ich setze Grenzen manchmal zu spät, um nicht „hart“ zu wirken.",
+        "Ich passe mich an, obwohl ich innerlich anders entscheiden würde.",
+        "Ich lasse Dinge laufen, um Harmonie zu halten – und zahle später den Preis dafür."
+      ]
+    },
+    {
+      "id": "leere",
+      "name": "Demon der Leere",
+      "short": "Leere",
+      "questions": [
+        "Erfolg fühlt sich für mich oft erstaunlich neutral an.",
+        "Ich funktioniere, aber echte Freude/Begeisterung ist seltener geworden.",
+        "Ich fühle mich trotz Business/Team/Erfolg innerlich manchmal allein oder abgekoppelt.",
+        "Ich bin häufiger zynisch, kalt oder innerlich müde, als ich es nach außen zeige.",
+        "Ich frage mich manchmal: Wofür mache ich das eigentlich – und finde keine klare Antwort, die mich wirklich trägt."
+      ]
+    }
+  ]
+}
